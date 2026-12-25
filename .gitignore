@@ -1,0 +1,13 @@
+parvaz.json
+run.json
+test*.json
+core.log
+*.db
+sing-box.exe
+sb.zip
+sing-box-*/
+font.ttf
+build/
+dist/
+*.spec
+__pycache__/
